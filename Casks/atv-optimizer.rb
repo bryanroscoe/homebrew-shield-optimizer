@@ -1,6 +1,6 @@
 cask "atv-optimizer" do
-  version "2.6.0"
-  sha256 "15b529eb3867282313e9710a77e26411af0028611fdabc05e60f69ec875d1881"
+  version "2.6.1"
+  sha256 "56107f86e0567ebcc647e97f7d188f2b7324c421789b48bb3b74e29446a06c74"
 
   url "https://github.com/bryanroscoe/shield_optimizer/releases/download/v2-#{version}/ATV.Optimizer_#{version}_universal.dmg"
   name "ATV Optimizer"
